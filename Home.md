@@ -61,7 +61,7 @@ returns all resumes AND USER ASSOCIATED  AND SKILLS[]
 (use: filling out data tables) 
 
 
-All resume's 
+Add resume's 
 POST
 /Resumes
 Takes resume in format :
@@ -72,7 +72,23 @@ Takes resume in format :
         }
     }
 user.id in above is the corresponding user's ID to the resume  (ONLY ONE PER USER, server will accept multiple.. don't do it, use get resume by uid beFORE adding a resume to make sure there isn't one associated)
-returns 
+returns the resume object created (will send back blanks for user object but server side it is full) +  skills object array 
+
+
+Find Resume by User ID 
+POST
+/Resumes/uid
+Takes User in format :
+ {
+   "id": 3
+ }
+(can accept a full fledged user as well)
+returns the FULL resume with all user object + skills 
+returns status 400 if id isn't found 
+
+
+
+
 
 
 
