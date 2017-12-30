@@ -43,7 +43,16 @@ Update:
 POST
 /User/update
 takes user in format: 
-{"firstName":"asdqwd","lastName":"aqwdsd","email":"dwqwd","pnumber":"333333","password":"pqwdls","role":0,"id":2}
+{
+      "firstName": "asdqwd",
+      "lastName": "aqwdsd",
+      "email": "dwqwd",
+      "pnumber": "333333",
+      "password": "pqwdls",
+      "role": 0,
+      "id": 2
+
+  } 
 DO NOT SEND BLANKS OR NULLS FOR ANY PART OF THIS, it will store it. NEEDS id
 returns user if found 
 returns exception if not ( id isn't present) 
@@ -71,7 +80,9 @@ Takes resume in format :
             "id": 3
         }
     }
-user.id in above is the corresponding user's ID to the resume  (ONLY ONE PER USER, server will accept multiple.. don't do it, use get resume by uid beFORE adding a resume to make sure there isn't one associated)
+user.id in above is the corresponding user's ID to the resume  
+(ONLY ONE PER USER, server will accept multiple.. don't do it, 
+use get resume by uid beFORE adding a resume to make sure there isn't one associated)
 returns the resume object created (will send back blanks for user object but server side it is full) +  skills object array 
 
 
