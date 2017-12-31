@@ -138,8 +138,6 @@ WILL ADD A SKILL IF THE SKILLID ISNT FOUND
 (use: add skill/ profile editing of user )  
 
 
-
-
 -----Resume - Skills
 
 resume's add skills can add as many as you want initially 
