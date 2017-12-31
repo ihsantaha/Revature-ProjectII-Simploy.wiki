@@ -84,6 +84,8 @@ user.id in above is the corresponding user's ID to the resume
 (ONLY ONE PER USER, server will accept multiple.. don't do it, 
 use get resume by uid beFORE adding a resume to make sure there isn't one associated)
 returns the resume object created (will send back blanks for user object but server side it is full) +  skills object array 
+(first time making a resume, not sending in an ID)
+
 
 
 Find Resume by User ID 
@@ -96,6 +98,63 @@ Takes User in format :
 (can accept a full fledged user as well)
 returns the FULL resume with all user object + skills 
 returns status 400 if id isn't found 
+(use: view profile of user) 
+
+
+Update resume DESCRIPTION
+POST
+/Resumes/update
+Takes User in format :
+ {
+        "description": "eyyy11",
+        "resId": 0
+    }
+(can accept a full fledged resume/user as well)
+Updates a resume's description.
+(use: edit profile/resume of user)
+
+
+Update resume SKILLS  
+POST
+/Resumes/addskill
+Takes User in format :
+{
+	"skills" :[
+		{
+			"skillId":6,
+			"title":"AJAX"
+			
+		}
+	],
+	"resId": 0
+		
+}
+(can accept a full fledged resume/user as well)
+Updates a resume's SKILLS 
+returns: Resume /user/skills 
+returns error if skills are existent on resume/ typo on title
+WILL ADD A SKILL IF THE SKILLID ISNT FOUND 
+(use: add skill/ profile editing of user )  
+
+
+
+
+-----Resume - Skills
+
+resume's add skills can add as many as you want initially 
+after that one at a time 
+
+
+you need just id to delete but you need both to add 
+
+
+----Skills
+
+
+
+
+
+
 
 
 -----------------------------------------------------------------------------------------------
