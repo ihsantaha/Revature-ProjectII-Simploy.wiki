@@ -98,7 +98,8 @@ Takes User in format :
 (can accept a full fledged user as well)
 returns the FULL resume with all user object + skills 
 returns status 400 if id isn't found 
-(use: view profile of user) 
+(use: view profile of user. Must send a VALID user
+to get a resume, if non-valid user, will cause error.) 
 
 
 Update resume DESCRIPTION
