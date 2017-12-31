@@ -98,6 +98,8 @@ returns the FULL resume with all user object + skills
 returns status 400 if id isn't found 
 
 
+-----------------------------------------------------------------------------------------------
+Project
 
 
 
@@ -119,6 +121,11 @@ returns status 400 if id isn't found
 
 
 
+
+
+
+
+// no job controller no skill controller 
 
 
 
@@ -155,4 +162,13 @@ takes user in format:
 also accepts a blank user sans id... because that just makes sense. 
 returns  user if found
 returns blank/ (null?) if not  
+
+
+//////////projects ////////////////////////
+
+All Projects
+GET
+/Project
+returns all Projects -user object associated -resume associated- skill object array  associated
+(use: filling out data tables) 
 
