@@ -156,8 +156,165 @@ you need just id to delete but you need both to add
 
 
 
------------------------------------------------------------------------------------------------
-Project
+
+-----------------project-------------
+
+Add Project 
+POST
+/Project
+Takes Project in format :
+{
+       "description": "pls",
+        "startDate": "12-11-09",
+        "endDate": "12-11-10",
+        "title": "Wedostuff",
+        "groupSize": 3,
+       "resume": {
+           "resId": 0
+       }
+}
+(can accept a full fledged resume/user as well)
+Updates a resume's Project, there can be multiple projects PER resume 
+returns: new project object, resume is nulled sans resId
+returns error if resid cannot be found ; 
+(use - add project to resume) 
+
+
+grab all projects  
+get
+/Project
+
+(can accept a full fledged resume/user as well)
+Updates a resume's Project, there can be multiple projects PER resume 
+returns: Resume /user/skills 
+(use ???? ) 
+
+
+
+delete Project 
+POST
+/Project/delete
+Takes Project in format :
+{
+       "proId": 18
+}
+(can accept a full fledged resume/user as well)
+Remove a resume's Project based off of ID
+returns: null/ empty 
+returns error if proid cannot be found ; 
+(use - add project to resume) 
+
+
+
+get  Project  by RESUME id 
+POST
+/Project/resid
+Takes Resume in format :
+{
+        "resId": 0
+}
+(can accept a full fledged resume/user as well)
+Grabs all associated projects with the resume 
+returns all projects (inside of that object skills/resume/user) 
+returns [] if resID not found 
+(use - profile view) 
+
+
+
+
+
+
+
+
+
+//////////////////experience 
+get all gets all 
+GET
+
+add 
+POST
+ {
+        "company": "testusko",
+        "title": "papasmurf",
+        "startYear": "2000",
+        "endYear": "2009",
+        "resume": {
+        	"resId": 0
+        }
+}
+
+
+
+
+delete 
+/delete
+POST
+{
+       "expId": 0
+}
+
+
+
+Experience/id 
+{
+       "expId": 0
+}
+
+gets exp by id 
+(not needed except for test purposes) 
+
+
+Grab all 
+
+/resid 
+{
+        "resId": 0
+}
+grab all associated exp with the resume id 
+
+
+
+
+/////////////education 
+get all educations 
+GET
+
+add education 
+POST
+    {
+        "school": "University",
+        "type": "Bachelors",
+        "gradYear": 2090,
+        "resume": {
+            "resId": 0
+        }
+    }
+ 
+ 
+ 
+ delete education 
+{
+        "edu_id": 1
+}
+on success sends back education object 
+
+
+
+////////////////////////Jobs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -228,5 +385,31 @@ All Projects
 GET
 /Project
 returns all Projects -user object associated -resume associated- skill object array  associated
-(use: filling out data tables) 
+(use: filling out data tables)
 
+
+
+get  Project  by id 
+POST
+/Project/id
+Takes Project in format :
+{
+       "proId": 18
+}
+(can accept a full fledged resume/user as well)
+Updates a resume's Project, there can be multiple projects PER resume 
+returns: new project object, resume is nulled sans resId
+returns error if resid cannot be found ; 
+(use - ??) 
+
+
+
+get  Project  by title 
+POST
+/Project/title 
+Takes Project in format :
+{
+       "title": "??????"
+}
+
+(use - NONE) 
