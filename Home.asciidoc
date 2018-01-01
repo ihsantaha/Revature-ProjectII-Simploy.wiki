@@ -300,6 +300,39 @@ on success sends back education object
 
 
 
+//////////////////////certifications 
+
+check all certs 
+GET
+/Certification
+
+
+
+add certifications 
+POST 
+/Certification
+ {
+        "title": "Journeymon1",
+        "gotYear": "1901",
+        "resume": {
+            "resId": 0
+        }
+    }
+returns added cert ( with other fields null'd 
+
+
+
+/Certification/delete
+ {
+		"cert_id": 3
+    }
+grab single cert 
+returns what was deleted  
+returns nothing if not exist 
+
+
+
+
 ////////////////////////Jobs
 
 
@@ -413,3 +446,13 @@ Takes Project in format :
 }
 
 (use - NONE) 
+
+
+
+/////////////cert 
+
+/Certification/id
+ {
+		"cert_id": 3
+    }
+grab single cert 
