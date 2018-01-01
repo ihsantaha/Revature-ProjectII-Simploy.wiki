@@ -365,7 +365,7 @@ POST
 }
 
 
-Add a job 
+Add a skill to a  job 
 /Job/addskill
 POST
 Update resume SKILLS
