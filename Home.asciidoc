@@ -333,7 +333,64 @@ returns nothing if not exist
 
 
 
+
 ////////////////////////Jobs
+Get all jobs 
+/Job
+GET 
+
+
+
+Post to jobs 
+/Job 
+POST
+{
+        "description": "p1123l23ease d",
+        "title": "Prog32rammer1",
+        "location": "Tx2",
+        "company": "nexus1",
+        "website": "www.no.com",
+        "postDate": "12-11-91",
+        "user": {
+            "id": 3
+        }
+    }
+returns jobs object (willl have a partially filled out user as well with only uid) 
+
+Delete a job 
+/Job/delete
+POST
+ {
+        "jobId": 1
+}
+
+
+Add a job 
+/Job/addskill
+POST
+Update resume SKILLS
+Takes Job in format :
+{
+	"skills" :[
+		{
+			"skillId":6,
+			"title":"AJAX"
+
+		}
+	],
+	"jobId": 2
+
+}
+
+
+Get all jobs by userid
+/Job/uid
+POST
+(user object) 
+{
+            "id": 3
+}
+
 
 
 
@@ -456,3 +513,14 @@ Takes Project in format :
 		"cert_id": 3
     }
 grab single cert 
+
+//////////////job
+
+get individual job 
+/Job/id
+POST
+ {
+        "jobId": 1
+    }
+
+
