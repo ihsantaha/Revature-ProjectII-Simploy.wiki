@@ -384,7 +384,7 @@ Takes Job in format :
 
 
 Get all jobs by userid
-/Job/uid
+Job/uidjobs
 POST
 (user object) 
 {
@@ -522,5 +522,9 @@ POST
  {
         "jobId": 1
     }
-
+get first users job
+/Job/uid
+{
+    "id": 3
+}
 
