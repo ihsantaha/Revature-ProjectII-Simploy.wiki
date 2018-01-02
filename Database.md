@@ -1,6 +1,6 @@
 ![](https://github.com/ihsantaha/Revature-ProjectII-Simploy/blob/backend/test.JPG)
 
-**User**: The main person that can either be a job seeker or an employer
+**User**: The main person that can either be a job seeker or an employer\n
 **Resume**: The resume of the job seeker
 **Job**: The jobs being offered by the employers
 **Project**: The Projects that a Resume has
