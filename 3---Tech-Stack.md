@@ -10,6 +10,9 @@
 **Oracle SQL Developer**
 * Tool used to create, modify, and view the database
 
+**AWS RDS**
+* Web Service used to persist user data
+
 **Postman**
 * Tool used to test the back end calls for testing
 
