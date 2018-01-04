@@ -16,5 +16,8 @@
 **Eclipse**
 * IDE used to develop the back end
 
+**Angular DataTables**
+* Tables used for showing resumes and jobs
+
 **Visual Studio Code**
 * IDE used to develop the front end
